@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Việt Nam – Vẻ đẹp tiềm ẩn qua thơ ca</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body {
+    background:#fdfaf6;
+    color:#3e3e3e;
+}
+
+nav {
+    position:fixed;
+    width:100%;
+    background:#4a5c3a;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    z-index:1000;
+}
+
+nav a {
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+}
+
+nav a:hover {
+    text-decoration:underline;
+}
+
+/* Header */
+header {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    background: url('header.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    overflow: hidden;
+}
+
+header .overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.4); /* làm tối ảnh để chữ nổi bật */
+    z-index: 1;
+}
+
+header h1 {
+    position: relative;
+    z-index: 2; /* chữ nổi trên overlay */
+    font-size: clamp(2rem, 5vw, 4rem); /* responsive */
+    padding: 0 20px;
+    line-height: 1.2;
+}
+
+header h1 {
+    font-size:50px;
+}
+
+section {
+    padding:80px 12%;
+}
+
+.grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+img {
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 15px 30px rgba(0,0,0,0.15);
+    transition:0.4s;
+}
+
+img:hover {
+    transform:scale(1.05);
+}
+
+h2 {
+    margin-bottom:20px;
+    color:#4a5c3a;
+    border-left:4px solid #4a5c3a;
+    padding-left:10px;
+}
+
+p {
+    line-height:1.8;
+}
+
+/* Card Con Người */
+.card-container {
+    display:flex;
+    gap:30px;
+    margin-top:30px;
+}
+
+.card {
+    background:#f0ede6;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    flex:1;
+    transition:0.3s;
+}
+
+.card:hover {
+    transform:translateY(-10px);
+}
+
+.card img {
+    width:100%;
+    border-radius:15px;
+    margin-bottom:15px;
+}
+
+/* Lục bát */
+#lucbat {
+    display:flex;
+    flex-direction:row-reverse;
+    align-items:center;
+    gap:40px;
+}
+
+.lucbat {
+    font-size:18px;
+    line-height:2;
+    margin:15px 0;
+    font-style:normal;
+}
+
+.indent {
+    display:inline-block;
+    padding-left:25px; 
+}
+
+.tacgia {
+    font-style:italic;
+    margin-bottom:10px;
+    text-align:left;
+}
+
+/* Chữ viết */
+#chunom p {
+    font-style:normal;
+    text-align:left;
+}
+
+/* Form */
+.form-section {
+    background:#f0ede6;
+    border-radius:20px;
+    padding:40px;
+}
+
+label {
+    display:block;
+    margin-bottom:8px;
+}
+
+textarea {
+    width:100%;
+    padding:10px;
+    border-radius:10px;
+    border:1px solid #ccc;
+    margin-top:10px;
+}
+
+button {
+    margin-top:15px;
+    padding:12px;
+    border:none;
+    background:#4a5c3a;
+    color:white;
+    border-radius:10px;
+}
+
+footer {
+    background:#4a5c3a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div>Vietnam Poetry</div>
+    <div>
+        <a href="#trangchu">Trang chủ</a>
+        <a href="#thiennhien">Thiên nhiên</a>
+        <a href="#connguoi">Con người</a>
+        <a href="#lucbat">Thể thơ lục bát</a>
+        <a href="#chunom">Chữ viết</a>
+        <a href="#khaosat">Khảo sát</a>
+    </div>
+</nav>
+
+<header>
+    <div class="overlay"></div>
+    <h1>Việt Nam – Vẻ đẹp tiềm ẩn qua thơ ca</h1>
+</header>
+<!-- INTRO -->
+<section id="trangchu">
+  <p>
+    Việt Nam không chỉ đẹp ở những gì ta nhìn thấy, mà còn đẹp ở những gì ta cảm nhận được.
+    Có những vẻ đẹp không nằm ở cảnh sắc rực rỡ, mà ẩn sâu trong từng vần thơ –
+    nơi thiên nhiên và con người hòa quyện bằng cảm xúc.
+  </p>
+</section>
+
+<!-- THIÊN NHIÊN -->
+<section id="thiennhien" class="grid">
+    <img src="anh1.jpg" alt="Phong cảnh Việt Nam"style="width: 400px; height: auto;">
+    <div>
+        <h2>Thơ lục bát – bản sắc dân tộc</h2>
+    <div>
+        <h2>Thiên nhiên qua thơ ca</h2>
+        <p>Thiên nhiên Việt Nam hiện lên trong thơ ca không chỉ là cảnh vật, mà còn là nơi gửi gắm cảm xúc con người.</p>
+        <p><b>“Sóng gợn tràng giang buồn điệp điệp”</b></p>
+        <p class="tacgia">— Huy Cận (Tràng giang)</p>
+        <p>Không gian rộng lớn nhưng thấm đẫm nỗi cô đơn, khiến cảnh vật trở nên có hồn và giàu cảm xúc.</p>
+    </div>
+</section>
+
+<section style="display:flex; flex-direction:row-reverse; align-items:center; gap:40px;">
+    <img src="anh2.jpg" alt="Chiếc thuyền nhẹ hăng"style="width: 400px; height: auto;">
+    <div>
+        <h2>Thơ lục bát – bản sắc dân tộc</h2>
+    <div>
+        <p><b>“Chiếc thuyền nhẹ hăng như con tuấn mã”</b></p>
+        <p class="tacgia">— Huy Cận (Tràng giang)</p>
+        <p>Không gian rộng lớn nhưng thấm đẫm nỗi cô đơn, khiến cảnh vật trở nên có hồn và giàu cảm xúc.</p>
+    </div>
+</section>
+
+<p style="margin:30px 80px; font-weight:600; border-left:3px solid #999; padding-left:10px;">
+    Thiên nhiên không chỉ đẹp ở hình dáng mà còn ở cảm xúc nó mang lại.   
+</p>
+
+<!-- CON NGƯỜI -->
+<section id="connguoi">
+<h2>Con người trong thơ ca</h2>
+<div class="card-container">
+    <div class="card">
+        <img src="anh3.jpg" alt="Người lính">
+        <p><b>“Đầu súng trăng treo”</b></p>
+        <p class="tacgia">— Chính Hữu (Đồng chí)</p>
+        <p>Hình ảnh người lính vừa hiện thực vừa lãng mạn, thể hiện tinh thần kiên cường và vẻ đẹp tâm hồn.</p>
+    </div>
+    <div class="card">
+        <img src="anh4.jpg" alt="Con người Việt Nam">
+        <p><b>“Dẫu xuôi về phương Bắc <br> Dẫu ngược về phương Nam”</b></p>
+        <p class="tacgia">— Xuân Quỳnh</p>
+        <p>Đó là tình yêu tha thiết, thủy chung – những giá trị rất đặc trưng của con người Việt Nam.</p>
+    </div>
+    <div class="card">
+        <img src="anh5.jpg" alt="Quê hương">
+        <p><b>“Quê hương là chùm khế ngọt”</b></p>
+        <p class="tacgia">— Đỗ Trung Quân</p>
+        <p>Ký ức tuổi thơ và tình cảm gia đình.</p>
+    </div>
+</div>
+</section>
+
+<!-- LỤC BÁT -->
+<section id="lucbat" class="grid">
+    <img src="anh6.jpg" alt="Thơ lục bát" style="width: 400px; height: auto;">
+    <div>
+    <h2>Thơ lục bát – bản sắc dân tộc</h2>
+        <p class="lucbat">
+        
+        <p>Thơ lục bát là thể thơ truyền thống gắn bó sâu sắc với đời sống người Việt. Với nhịp điệu nhẹ nhàng, uyển chuyển, lục bát không chỉ dễ nhớ, dễ thuộc mà còn giàu sức biểu cảm, thường được dùng trong ca dao, lời ru và các tác phẩm văn học.</p>
+    </div>
+</section>
+
+<!-- CHỮ VIẾT -->
+<section id="chunom" class="grid">
+    <img src="anh7.jpg" alt="Chữ viết Việt Nam"style="width: 400px; height: auto;">
+    <div>
+        <h2>Chữ viết – vẻ đẹp văn hóa</h2>
+        <p>Không chỉ có thiên nhiên hay con người, vẻ đẹp của Việt Nam còn được lưu giữ trong từng nét chữ. Từ chữ Hán đến chữ Nôm, chữ viết không chỉ để ghi chép mà còn là nơi gửi gắm tâm hồn và bản sắc dân tộc. Những con chữ xưa không chỉ để đọc mà còn để cảm. Đó có thể là lời ru, câu ca dao hay những dòng thư pháp ngày Tết.</p>
+        <p>Những chữ như “An khang thịnh vượng” không chỉ đẹp ở hình thức mà còn chứa đựng ước nguyện về bình an và hạnh phúc.</p>
+    </div>
+</section>
+
+<p style="margin:30px 80px; font-weight:600; border-left:3px solid #999; padding-left:10px;">
+    Chính điều đó đã làm nên vẻ đẹp bền vững của chữ viết Việt Nam – giản dị nhưng sâu sắc, lặng lẽ mà giàu ý nghĩa.  
+</p>
+
+<!-- KHẢO SÁT -->
+<section id="khaosat">
+    <div class="form-section">
+        <h2>Khảo sát cảm nhận</h2>
+        <form>
+            <p>Bạn thấy nội dung trang web có hấp dẫn không?</p>
+            <label><input type="radio" name="like1"> 👍 Có</label>
+            <label><input type="radio" name="like1"> 👎 Không</label>
+            
+            <p>Bạn thấy nội dung trang web có bổ ích không?</p>
+            <label><input type="radio" name="like2"> 👍 Có</label>
+            <label><input type="radio" name="like2"> 👎 Không</label>
+
+            <p>Bạn thích phần nào nhất?</p>
+            <label><input type="checkbox"> Về thiên nhiên</label>
+            <label><input type="checkbox"> Về con người</label>
+            <label><input type="checkbox"> Về thể thơ dân tộc</label>
+            <label><input type="checkbox"> Về nét chữ</label>
+
+            <p>Hãy chia sẻ cảm nhận của bạn cho chúng mình nhé:</p>
+            <textarea rows="4"></textarea>
+
+            <button type="submit">Gửi khảo sát</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>Người thực hiện: Hồng Nga & Hà Vi</p>
+    <p>Lớp: 12a1  ; Trường : THPT Số 1 Nguyễn Trãi</p>
+</footer>
+
+</body>
+</html>
